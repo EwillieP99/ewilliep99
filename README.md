@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Ethan 👋</h1>
-<h3 align="center">Data & workflow automation — turning messy, manual processes into systems that run themselves</h3>
+<h3 align="center">I am relatively new to programming. Enjoying building personal projects </h3>
 
 ---
 
