@@ -1,15 +1,14 @@
-<h1 align="center">Hi, I'm Ethan 👋</h1>
-<h3 align="center">I am relatively new to programming. Enjoying building personal projects </h3>
+# Hi, I'm Ethan 👋
 
----
+I build apps and AI agents, and I like working on things that bring people together.
 
-🔹 I build data tooling and automation that takes repetitive work off people's plates —
-data enrichment, pipeline cleanup, and workflows that connect the tools a business already uses.
-
-- 🔭 **Currently working on:** a mental health startup on my campus
-- 🌱 **Currently learning:** SQL, APIs, data orchestration
-- 💬 **Ask me about:** data enrichment, workflow automation, and turning spreadsheets into systems
+- 🔭 **Building:** Resonate, a mental wellness app. It's a prototype, and I'm working on what comes next.
+- 🤖 **Try this:** [NaviPress](https://github.com/EwillieP99/navipress), AI agents that help UF students build a WordPress site and check the AI's work
+- 🎓 **Background:** UF grad and former president of its 300-member AI club
+- 💬 **Ask me about:** AI agents, workflow automation, and turning spreadsheets into systems
 - ⚡ **Fun fact:** I have a twin brother
+
+More at [ethanpecora.com](https://ethanpecora.com)
 
 ### 🛠️ Tools I work with
 <!-- trim or swap these to match what you actually use -->
